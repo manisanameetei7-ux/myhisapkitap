@@ -1,0 +1,7 @@
+First F-Droid release.
+
+- Stock, sales, expenses and customer ledger
+- Invoices with PDF printing and UPI QR codes
+- Daily and monthly reports
+- English, Assamese, Turkish and Hindi labels
+- Works fully offline; all data stays on your device

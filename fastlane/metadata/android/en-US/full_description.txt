@@ -1,0 +1,18 @@
+Hisap Kitap helps small shop owners manage daily business records from one app.
+
+<b>Features</b>
+<ul>
+<li>Track product stock in and sales out</li>
+<li>Record investments and expenses</li>
+<li>Manage customer credit and payment records</li>
+<li>Track cash, card, and UPI payment methods</li>
+<li>Create invoices and print them as PDF</li>
+<li>Generate UPI payment QR codes</li>
+<li>Copy WhatsApp invoice and reminder links to share</li>
+<li>Low-stock alerts</li>
+<li>Daily and monthly reports</li>
+<li>Labels in English, Assamese, Turkish, and Hindi</li>
+</ul>
+
+<b>Privacy</b>
+Hisap Kitap does not request internet access, contains no ads, analytics or trackers, and stores all data locally on your device.

@@ -1,0 +1,51 @@
+Categories:
+  - Money
+  - Office
+License: MIT
+AuthorName: Manisana meetei
+AuthorEmail: manisanameetei7@gmail.com
+SourceCode: https://github.com/manisanameetei7-ux/myhisapkitapv2.0
+IssueTracker: https://github.com/manisanameetei7-ux/myhisapkitapv2.0/issues
+Changelog: https://github.com/manisanameetei7-ux/myhisapkitapv2.0/releases
+
+AutoName: Hisap Kitap
+
+RepoType: git
+Repo: https://github.com/manisanameetei7-ux/myhisapkitapv2.0.git
+
+Builds:
+  - versionName: 2.0.1
+    versionCode: 34
+    commit: v2.0.1
+    output: build/app/outputs/flutter-apk/app-release.apk
+    srclibs:
+      - flutter@3.50.3
+    rm:
+      - ios
+      - linux
+      - macos
+      - windows
+      - web
+      - test
+      - src
+      - assets/product_images
+      - server.ts
+      - index.html
+      - package.json
+      - package-lock.json
+      - bun.lock
+    prebuild:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter config --no-analytics
+      - $$flutter$$/bin/flutter pub get --enforce-lockfile
+    scandelete:
+      - .pub-cache
+    build:
+      - export PUB_CACHE=$(pwd)/.pub-cache
+      - $$flutter$$/bin/flutter build apk --release
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckData: pubspec.yaml|version:\s.+\+(\d+)|.|version:\s(.+)\+
+CurrentVersion: 2.0.1
+CurrentVersionCode: 34
